@@ -1,0 +1,26 @@
+{
+  "name": "acdev",
+  "version": "1.0.0",
+  "description": "A dedicated development environment for GeoFS aircraft.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ariakim-Taiyo/ACDEV.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ariakim-Taiyo/ACDEV/issues"
+  },
+  "homepage": "https://github.com/Ariakim-Taiyo/ACDEV#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
